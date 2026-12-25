@@ -4,4 +4,4 @@ learning web design and develoaping
 -------------------------
 
 * 📍Germany
-* 🖥️See my web at [zukan](https://zukan.pntr.dev)
+* 🖥️See my portfolio at [zukan](https://zukan.pntr.dev)
